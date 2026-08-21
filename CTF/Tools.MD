@@ -7,7 +7,7 @@ Here's the integrated OSINT and Cryptography section, with all relevant resource
 If I get an OSINT question, what can I do? Depending on the question, you may:
 
 - **Just look it up!**
-- **Find metadata:** [Metadata2Go](http://metadata2go.com/)
+- **Find image metadata:** [Metadata2Go](https://www.metadata2go.com/) or [Metadata Viewer](https://metadataremover.ai/metadata-viewer) (browser-local; corroborate CTF/forensic results with ExifTool).
 - **HTTP Headers questions:** [HTTP Header Fields](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields#Request_fields)
 - **Website registration data lookup:** [ICANN Lookup](https://lookup.icann.org/en)
 - **PGP Lookup Database:**
